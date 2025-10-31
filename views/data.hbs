@@ -1,0 +1,13 @@
+<h1>All Airbnb Listings</h1>
+<table>
+  <tr><th>ID</th><th>Name</th><th>Country</th><th>Price</th><th>Image</th></tr>
+  {{#each records}}
+  <tr {{highlightEmpty NAME}}>
+    <td>{{id}}</td>
+    <td>{{fixName NAME}}</td>
+    <td>{{fixName country}}</td>
+    <td>{{price}}</td>
+    <td><img src="{{thumbnail}}" alt="thumb"></td>
+  </tr>
+  {{/each}}
+</table>

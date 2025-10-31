@@ -1,0 +1,33 @@
+<h1>{{title}}</h1>
+
+<table>
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Price</th>
+      <!-- Add other columns -->
+    </tr>
+  </thead>
+  <tbody>
+    {{#each records}}
+      <tr {{highlightEmpty this.NAME}}>
+        <td>{{this.id}}</td>
+        <td>{{fixName this.NAME}}</td>
+        <td>{{this.price}}</td>
+      </tr>
+    {{/each}}
+  </tbody>
+</table>
+
+<div class="pagination">
+  {{#if hasPrevPage}}
+    <a href="?page={{decrement currentPage}}">Previous</a>
+  {{/if}}
+
+  <span>Page {{currentPage}} of {{totalPages}}</span>
+
+  {{#if hasNextPage}}
+    <a href="?page={{increment currentPage}}">Next</a>
+  {{/if}}
+</div>

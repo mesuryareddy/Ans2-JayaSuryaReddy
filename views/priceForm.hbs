@@ -1,0 +1,7 @@
+<h1>Price Range Search</h1>
+<form method="POST">
+  <label>Min: <input type="number" name="min" required></label>
+  <label>Max: <input type="number" name="max" required></label>
+  <button>Search</button>
+</form>
+{{#if errors}}<ul class="error">{{#each errors}}<li>{{msg}}</li>{{/each}}</ul>{{/if}}

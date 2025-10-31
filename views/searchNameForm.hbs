@@ -1,0 +1,26 @@
+<h1>Search by Property Name</h1>
+
+<form action="/search/nameresult" method="get">
+  <input 
+    type="text" 
+    name="name" 
+    placeholder="Enter property name (e.g. Clean)" 
+    value="{{data.name}}" 
+    required 
+  />
+  <button type="submit">Search</button>
+</form>
+
+{{#if errors}}
+  <div class="error">
+    <ul>
+      {{#each errors}}
+        <li>{{this.msg}}</li>
+      {{/each}}
+    </ul>
+  </div>
+{{/if}}
+
+{{#if searchName}}
+  <p><em>Showing results for: <strong>"{{searchName}}"</strong></em></p>
+{{/if}}

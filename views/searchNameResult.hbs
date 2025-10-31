@@ -1,0 +1,32 @@
+<h1>Search Results for "{{searchName}}"</h1>
+
+{{#if matches.length}}
+  <p><strong>{{matches.length}}</strong> property(ies) found:</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>ID</th>
+        <th>Host</th>
+        <th>Price</th>
+        <th>Image</th>
+      </tr>
+    </thead>
+    <tbody>
+      {{#each matches}}
+      <tr {{highlightEmpty NAME}}>
+        <td>{{fixName NAME}}</td>
+        <td>{{id}}</td>
+        <td>{{fixName host name}}</td>
+        <td>{{price}}</td>
+        <td><img src="{{thumbnail}}" alt="{{fixName NAME}}"></td>
+      </tr>
+      {{/each}}
+    </tbody>
+  </table>
+{{else}}
+  <p class="error">No properties found with name "<strong>{{searchName}}</strong>".</p>
+{{/if}}
+
+<p><a href="/search/namesearch">← Search Again</a></p>

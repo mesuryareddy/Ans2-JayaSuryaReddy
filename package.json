@@ -1,0 +1,26 @@
+{
+  "name": "ans2-jayasuryareddy",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mesuryareddy/Ans2-JayaSuryaReddy.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/mesuryareddy/Ans2-JayaSuryaReddy/issues"
+  },
+  "homepage": "https://github.com/mesuryareddy/Ans2-JayaSuryaReddy#readme",
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-handlebars": "^8.0.3",
+    "express-validator": "^7.3.0"
+  }
+}

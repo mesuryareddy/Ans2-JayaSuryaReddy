@@ -1,0 +1,9 @@
+{{#if property}}
+<h1>{{fixName property.NAME}}</h1>
+<p><strong>ID:</strong> {{property.id}}</p>
+<p><strong>Name:</strong> {{fixName property.NAME}}</p>
+<img src="{{property.thumbnail}}" alt="property">
+{{else}}
+<p class="error">Property ID "{{searchId}}" not found.</p>
+<a href="/search/Name">← Back</a>
+{{/if}}

@@ -1,0 +1,12 @@
+<h1>Results ({{records.length}} found)</h1>
+<table>
+  <tr><th>Name</th><th>Price</th><th>Image</th></tr>
+  {{#each records}}
+
+      <tr {{highlightEmpty this.NAME}}>
+        <td>{{fixName this.NAME}}</td>
+        <td>{{this.price}}</td>
+        <td><img src="{{thumbnail}}" alt="thumb"></td>
+      </tr>
+  {{/each}}
+</table>

@@ -1,0 +1,6 @@
+<h1>Search by Property ID</h1>
+<form action="/search/result" method="get">
+  <input type="text" name="id" placeholder="Enter ID" required>
+  <button>Search</button>
+</form>
+{{#if errors}}<p class="error">{{#each errors}}{{msg}}{{/each}}</p>{{/if}}
